@@ -18,7 +18,7 @@ interface Props {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
-const { title, description, date, updated, cover, coverAlt, tags, videos } = post.data;
+const { title, description, date, updated, cover, tags, videos } = post.data;
 const minutes = postMinutes(post);
 const section = postSection(post);
 
@@ -82,20 +82,6 @@ const components = { YouTube, Rutube, Vk, Video };
         </button>
       </div>
     </header>
-
-    {videos.length === 0 && cover && (
-      <div class="container-page mt-10">
-        <img
-          src={cover}
-          alt={coverAlt ?? ''}
-          width="1600"
-          height="1000"
-          class="aspect-[16/10] w-full rounded-[1.4rem] border border-line object-cover"
-          loading="eager"
-          decoding="async"
-        />
-      </div>
-    )}
 
     {videos.length > 0 && (
       <div class="container-page mt-10">

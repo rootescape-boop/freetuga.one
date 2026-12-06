@@ -5,6 +5,10 @@ backend:
   repo: rootescape-boop/freetuga.one
   branch: main
 
+# Изменения сначала сохраняются как черновики (ветка), в main сайта попадают
+# только после нажатия Publish в админке (через Pull Request).
+publish_mode: editorial_workflow
+
 site_url: https://freetuga.one
 display_url: https://freetuga.one
 logo:
